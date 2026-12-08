@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VogueVibe - Curated Fashion & Apparel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">VogueVibe</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#reviews">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-outline">Login</a>
+        <a href="#contact" class="btn btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Elevated style, delivered to your wardrobe</h1>
+          <p>Shop the latest trends, timeless essentials, and curated designer pieces delivered right to your doorstep.</p>
+          <a href="#collections" class="btn btn-primary">Shop Now</a>
+          <form class="search-bar" action="#collections">
+            <label for="search-input" class="visually-hidden">Search styles or brands</label>
+            <input type="text" id="search-input" placeholder="Search styles, brands, or items..." required>
+            <label for="category-select" class="visually-hidden">Select Category</label>
+            <select id="category-select">
+              <option value="all">All Categories</option>
+              <option value="womenswear">Womenswear</option>
+              <option value="menswear">Menswear</option>
+              <option value="footwear">Footwear</option>
+              <option value="accessories">Accessories</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Search</button>
+          </form>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="Stylish woman walking with fashion shopping bags">
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="section">
+      <div class="container">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="category-grid">
+          <article class="category-card">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=200&q=80" alt="Model wearing contemporary womenswear">
+            <h3>Womenswear</h3>
+          </article>
+          <article class="category-card">
+            <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=200&q=80" alt="Tailored menswear jacket and shirt">
+            <h3>Menswear</h3>
+          </article>
+          <article class="category-card">
+            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=200&q=80" alt="Minimalist casual sneakers">
+            <h3>Footwear</h3>
+          </article>
+          <article class="category-card">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=200&q=80" alt="Leather handbag and sunglasses">
+            <h3>Bags</h3>
+          </article>
+          <article class="category-card">
+            <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=200&q=80" alt="Classic wristwatch and jewelry">
+            <h3>Accessories</h3>
+          </article>
+          <article class="category-card">
+            <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=200&q=80" alt="Casual streetwear hoodie and denim">
+            <h3>Streetwear</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Featured Collections</h2>
+        <div class="restaurant-grid">
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=600&q=80" alt="Autumn minimalist coat and trousers">
+            <div class="card-body">
+              <h3>Urban Minimalist</h3>
+              <p class="cuisine">Outerwear, Tailored Essentials</p>
+              <div class="card-meta">
+                <span class="rating">4.9 ★</span>
+                <span>From ₹1,499</span>
+              </div>
+            </div>
+          </article>
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=600&q=80" alt="Folded organic cotton t-shirts">
+            <div class="card-body">
+              <h3>Everyday Linen & Cotton</h3>
+              <p class="cuisine">Casuals, Breathable Basics</p>
+              <div class="card-meta">
+                <span class="rating">4.7 ★</span>
+                <span>From ₹799</span>
+              </div>
+            </div>
+          </article>
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=80" alt="Elegant evening cocktail dress">
+            <div class="card-body">
+              <h3>Evening Luxe</h3>
+              <p class="cuisine">Occasionwear, Formal</p>
+              <div class="card-meta">
+                <span class="rating">4.8 ★</span>
+                <span>From ₹2,999</span>
+              </div>
+            </div>
+          </article>
+          <article class="restaurant-card">
+            <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?auto=format&fit=crop&w=600&q=80" alt="Modern oversized streetwear outfit">
+            <div class="card-body">
+              <h3>Metro Street</h3>
+              <p class="cuisine">Denim, Oversized Tees</p>
+              <div class="card-meta">
+                <span class="rating">4.6 ★</span>
+                <span>From ₹1,199</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="offers" class="section">
+      <div class="container">
+        <h2 class="section-title">Season Offers</h2>
+        <div class="offers-grid">
+          <aside class="offer-card">
+            <h3>25% OFF First Purchase</h3>
+            <p>Use code <strong>VOGUE25</strong> at checkout on your first fashion order.</p>
+          </aside>
+          <aside class="offer-card">
+            <h3>Free Express Shipping</h3>
+            <p>Enjoy complimentary doorstep delivery on all orders above ₹999.</p>
+          </aside>
+          <aside class="offer-card">
+            <h3>Weekend Wardrobe Deal</h3>
+            <p>Buy 2 Get 1 Free on all basic tees and accessories every weekend.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">What Our Shoppers Say</h2>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <p>"The fabric quality is unmatched and the sizing guide was spot on. Easily my favorite online store now."</p>
+            <h4>Ananya R.</h4>
+          </article>
+          <article class="review-card">
+            <p>"Super fast shipping and hassle-free exchanges. The Urban Minimalist coat looks way more expensive than it was."</p>
+            <h4>Rohan K.</h4>
+          </article>
+          <article class="review-card">
+            <p>"Clean browsing experience, great curated collections, and the seasonal promo codes offer real value."</p>
+            <h4>Meera S.</h4>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-wrap">
+        <div class="contact-info">
+          <h2>Get in Touch</h2>
+          <p>Have a question about sizing, an order, or styling advice? Reach out to our fashion support team.</p>
+          <ul class="contact-list">
+            <li>Email: support@voguevibe.in</li>
+            <li>Phone: +91 9971912079</li>
+            <li>Hours: 10:00 AM – 8:00 PM Daily</li>
+          </ul>
+        </div>
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" placeholder="Enter your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email-address">Email Address</label>
+            <input type="email" id="email-address" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Write your inquiry here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#" class="logo">VogueVibe</a>
+        <p class="footer-copy">© 2026 VogueVibe Fashion. All rights reserved.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#contact">Support</a></li>
+      </ul>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+          </svg>
+        </a>
+        <a href="#" aria-label="Twitter">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
